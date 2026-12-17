@@ -1,0 +1,8 @@
+{
+  "name": "Reelmark",
+  "description": "A Letterboxd-inspired MERN movie review aggregator with half-star ratings, personal watchlists, and Gemini AI critics consensus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
